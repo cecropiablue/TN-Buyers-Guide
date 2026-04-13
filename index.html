@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Strategic Buyer's Intelligence Report | The Nashville Nonna</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Urbanist:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root { 
+            --brand-red: #A81C2E; 
+            --brand-yellow: #FBBF24; 
+            --deep-black: #000000;
+            --pure-white: #FFFFFF;
+        }
+        
+        * { box-sizing: border-box; }
+        
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: white; 
+            color: var(--deep-black); 
+            line-height: 1.4; 
+            margin: 0;
+            padding: 0;
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        .serif { font-family: 'Playfair Display', serif; }
+        .urbanist { font-family: 'Urbanist', sans-serif; }
+
+        .ebook-container {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            position: relative;
+        }
+
+        .doc-section {
+            padding: 25px 60px;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .cover-section {
+            padding: 80px 60px;
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), 
+                        url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            border-bottom: none;
+        }
+
+        .pill-tag {
+            display: inline-block;
+            background: var(--brand-red);
+            color: white;
+            padding: 3px 10px;
+            font-size: 9px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            margin-bottom: 12px;
+            border: 1px solid var(--brand-yellow);
+        }
+
+        .strategy-header {
+            font-size: 1.85rem;
+            line-height: 1.1;
+            margin-bottom: 0.75rem;
+            color: var(--brand-red);
+            font-weight: 700;
+        }
+
+        .roadmap-row {
+            display: grid;
+            grid-template-columns: 50px 1fr;
+            gap: 15px;
+            align-items: center;
+            margin-bottom: 12px;
+            padding: 12px 20px;
+            background: #FFFBEB;
+            border-radius: 4px;
+            border-left: 4px solid var(--brand-red);
+        }
+
+        .roadmap-num {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: var(--brand-red);
+            line-height: 1;
+        }
+
+        /* Redesigned Strategy Call-Out Card */
+        .strategy-card {
+            background: white;
+            border-left: 6px solid var(--brand-red);
+            border-top: 1px solid #f1f5f9;
+            border-right: 1px solid #f1f5f9;
+            border-bottom: 1px solid #f1f5f9;
+            padding: 30px;
+            border-radius: 4px 12px 12px 4px;
+            box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05);
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .footer-black {
+            background-color: var(--deep-black);
+            color: white !important;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .donna-name-ref { font-size: 1.3rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--brand-red); } 
+        
+        .veritas-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem; 
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: white;
+        }
+
+        .veritas-phone {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--brand-yellow);
+        }
+
+        .donna-phone-cta {
+            font-size: 1.6rem;
+            font-weight: 900;
+            color: var(--brand-red);
+            margin-top: 5px;
+        }
+
+        .force-black { color: var(--deep-black) !important; }
+
+        @media print {
+            .doc-section { 
+                page-break-inside: avoid !important;
+                padding: 40px !important;
+            }
+            .no-print { display: none !important; }
+            .ebook-container { max-width: none !important; margin: 0 !important; }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-md shadow-sm z-50 p-3 flex justify-center gap-4 no-print">
+        <button onclick="window.print()" class="bg-[#A81C2E] text-white px-8 py-2 rounded-full text-[10px] font-bold uppercase tracking-widest hover:bg-black transition-all">
+            <i class="fa-solid fa-file-pdf mr-2"></i> Save as PDF
+        </button>
+    </div>
+
+    <div class="ebook-container">
+        
+        <!-- COVER SECTION -->
+        <section class="doc-section cover-section">
+            <p class="uppercase tracking-[0.6em] text-[10px] font-black text-white mb-4">The Nashville Nonna • Market Intelligence</p>
+            <h1 class="serif text-4xl md:text-5xl font-bold leading-none mb-6 text-white">
+                Nashville <br>Homeownership, <br><span class="italic text-brand-yellow">Simplified.</span>
+            </h1>
+            <div class="w-16 h-1 bg-brand-yellow mx-auto mb-6"></div>
+            <p class="urbanist text-lg font-medium max-w-md mx-auto leading-relaxed mb-8 text-white">
+                Planting roots in Music City starts with a strategy, not a search engine.
+            </p>
+            <p class="serif text-xl italic text-brand-yellow border-t border-white/20 pt-6">
+                "You don't need a massive windfall to get the keys. You just need a better strategy."
+            </p>
+        </section>
+
+        <!-- PAGE 2: THE 20% MYTH -->
+        <section class="doc-section">
+            <div class="pill-tag">Equity Strategy</div>
+            <h2 class="serif strategy-header">The 20% Myth.</h2>
+            <div class="space-y-3">
+                <p class="text-base font-bold">
+                    Waiting 3 years to save an extra $40,000 can be a fatal mistake in Nashville.
+                </p>
+                <p class="text-sm leading-relaxed">
+                    While 20% down avoids PMI, waiting to save that cash in our fast-appreciating market might cost you over <strong>$60,000 in lost equity</strong> as home values climb faster than you can save.
+                </p>
+                
+                <div class="bg-[#FFFBEB] p-5 border-l-4 border-brand-red mt-4">
+                    <h4 class="font-black text-brand-red uppercase text-[9px] mb-2 tracking-widest">The FHA 3.5% Path</h4>
+                    <p class="text-sm font-medium force-black">
+                        Secure your asset now. Modern PMI can often be removed automatically once your home hits 20% equity through appreciation—<strong>without a full refinance.</strong>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 3: THE TN LEG-UP -->
+        <section class="doc-section">
+            <div class="pill-tag">Local Leverage</div>
+            <h2 class="serif strategy-header">The TN Leg-Up.</h2>
+            <div class="space-y-4 text-black">
+                <p class="text-sm font-medium force-black">
+                    The <strong>Tennessee Housing Development Agency (THDA)</strong> provides a suite of Great Choice programs designed to bridge the affordability gap for local families.
+                </p>
+                
+                <div class="bg-[#FFFBEB] p-5 border-l-4 border-brand-red shadow-sm">
+                    <h4 class="serif text-lg font-bold text-brand-red mb-1 force-black">The $6,000 Forgivable Grant</h4>
+                    <p class="text-sm leading-relaxed force-black font-medium">
+                        This assistance is provided as a second mortgage for down payment or closing costs. It is <strong>completely forgiven</strong> after living in the home for 15 years, meaning you never pay it back.
+                    </p>
+                </div>
+
+                <div class="bg-white p-4 border-t-2 border-brand-yellow">
+                    <p class="text-brand-red font-black text-[9px] uppercase mb-2 tracking-widest underline underline-offset-4 force-black">Insider Intelligence:</p>
+                    <ul class="space-y-1 text-sm force-black">
+                        <li><strong>Requirements:</strong> 640 minimum credit score and a brief education course.</li>
+                        <li><strong>Grant Loophole:</strong> Available to <strong>repeat buyers</strong> in Targeted Nashville zip codes.</li>
+                        <li><strong>Income Limits:</strong> These are higher than realized; professional couples often still qualify.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 4: THE OUTSKIRTS -->
+        <section class="doc-section">
+            <div class="pill-tag">Geography Strategy</div>
+            <h2 class="serif strategy-header">The Outskirts.</h2>
+            <div class="space-y-4">
+                <p class="text-sm font-medium">
+                    USDA loans cover beautiful suburbs where you can buy with <strong>0% Down Payment.</strong>
+                </p>
+                
+                <p class="text-[10px] font-black text-brand-red uppercase tracking-widest mb-2">Pockets you might consider exploring:</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                    <div class="flex items-center gap-3 bg-[#FFFBEB] p-3 border border-brand-yellow">
+                        <i class="fa-solid fa-map-pin text-brand-red text-xs"></i>
+                        <span class="urbanist font-black text-xs uppercase text-brand-red">Kingston Springs</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-[#FFFBEB] p-3 border border-brand-yellow">
+                        <i class="fa-solid fa-map-pin text-brand-red text-xs"></i>
+                        <span class="urbanist font-black text-xs uppercase text-brand-red">Fairview</span>
+                    </div>
+                    <div class="flex items-center gap-3 bg-[#FFFBEB] p-3 border border-brand-yellow">
+                        <i class="fa-solid fa-map-pin text-brand-red text-xs"></i>
+                        <span class="urbanist font-black text-xs uppercase text-brand-red">Pleasant View</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 5: THE RESERVES -->
+        <section class="doc-section">
+            <div class="pill-tag">Financial Shield</div>
+            <h2 class="serif strategy-header">The Reserves.</h2>
+            <div class="space-y-4">
+                <p class="text-sm font-medium">
+                    Lenders prioritize <strong>Reserves</strong>—the safety net left in your account after closing. Build your shield before you build your home.
+                </p>
+                <div class="bg-white border-y-2 border-brand-red py-6 text-center px-4">
+                    <p class="serif text-lg font-bold text-brand-red leading-tight mb-3">
+                        "Treat your House Fund like a bill that must be paid every month. You wouldn't skip your electric bill—don't skip your future."
+                    </p>
+                    <p class="text-[8px] uppercase tracking-widest font-black text-brand-yellow">— Nonna’s Advice</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 6: INVISIBLE COSTS -->
+        <section class="doc-section">
+            <div class="pill-tag">Closing Logic</div>
+            <h2 class="serif strategy-header">The Invisible Costs.</h2>
+            <div class="space-y-4">
+                <p class="text-sm">
+                    Plan for <strong>2–5%</strong> in closing costs covering Title Insurance, recording fees, and pre-paid taxes.
+                </p>
+                <div class="bg-[#FFFBEB] p-5 border-r-4 border-brand-red shadow-sm">
+                    <h4 class="serif text-base font-bold mb-2 text-brand-red">The 2-1 Interest Buy Down</h4>
+                    <p class="text-xs font-medium text-black">
+                        We frequently negotiate for the <strong>seller to pay</strong> to lower your interest rate for the first two years, providing massive monthly breathing room.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 7: ROADMAP & CONTACT -->
+        <section class="doc-section">
+            <h2 class="serif text-2xl font-bold text-brand-red mb-6 text-center uppercase tracking-tight">Your Action Plan.</h2>
+            
+            <div class="max-w-md mx-auto w-full mb-8">
+                <div class="roadmap-row">
+                    <div class="roadmap-num">1</div>
+                    <div>
+                        <h4 class="serif text-base font-bold text-brand-red leading-none">Get Pre-Approved</h4>
+                        <p class="text-black font-bold italic text-[10px] uppercase">Financial Foundations</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-row">
+                    <div class="roadmap-num">2</div>
+                    <div>
+                        <h4 class="serif text-base font-bold text-navy leading-none">Define Must-Haves</h4>
+                        <p class="text-black font-bold italic text-[10px] uppercase">Vision vs. Reality</p>
+                    </div>
+                </div>
+
+                <div class="roadmap-row">
+                    <div class="roadmap-num">3</div>
+                    <div>
+                        <h4 class="serif text-base font-bold text-navy leading-none">Start the Search</h4>
+                        <p class="text-black font-bold italic text-[10px] uppercase">Execution with Intent</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- REDESIGNED CTA BLOCK -->
+            <div class="mt-8 pt-8 border-t border-slate-100 text-center">
+                <div class="flex flex-col items-center gap-6">
+                    <div class="w-20 h-20 rounded-full overflow-hidden border-2 border-brand-yellow shadow-lg">
+                        <img src="https://static.wixstatic.com/media/8ae3b5_e7ed2fa0624f43cdabcd390059786937~mv2.png" alt="Donna Bradbury" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <p class="donna-name-ref mb-1">Donna Bradbury</p>
+                        <p class="text-[8px] uppercase tracking-[0.4em] text-brand-yellow font-black mb-5">Affiliate Broker • The Nashville Nonna</p>
+                        
+                        <div class="space-y-3">
+                            <a href="mailto:donna@donnabradbury.com" class="text-base font-bold text-brand-red underline decoration-brand-yellow underline-offset-4">donna@donnabradbury.com</a>
+                            <p class="donna-phone-cta">917-565-4328</p>
+                        </div>
+                    </div>
+                    
+                    <!-- NEW CLEAN CALL-OUT CARD -->
+                    <div class="strategy-card w-full max-w-sm">
+                        <p class="text-brand-red font-black text-[10px] uppercase tracking-[0.2em] mb-3">Step Into Your Future</p>
+                        <h3 class="serif text-xl font-bold text-black mb-5 leading-tight">Ready to build your <br>Nashville strategy?</h3>
+                        <a href="https://calendar.app.google/LcLpJGR8CqS2w9xh9" target="_blank" class="bg-[#FBBF24] hover:bg-[#D97706] text-black font-black py-4 px-8 rounded-full text-xs uppercase tracking-[0.2em] no-underline shadow-md transition-all inline-block w-full">
+                            Book Strategy Session
+                        </a>
+                        <p class="text-slate-400 font-bold text-[9px] uppercase tracking-widest mt-4">Click the button above or call us today</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer-black">
+            <p class="veritas-title mb-1">Veritas Realty Group</p>
+            <p class="veritas-phone">615-620-4700</p>
+            
+            <div class="w-12 h-px bg-brand-red mx-auto my-5 opacity-80"></div>
+            
+            <p class="text-[8px] uppercase tracking-widest text-white leading-loose font-bold">
+                8115 Isabella Ln STE 9, Brentwood, TN 37027<br>
+                Licensed in the State of Tennessee<br>
+                © 2026 The Nashville Nonna | Equal Housing Opportunity
+            </p>
+        </footer>
+    </div>
+
+</body>
+</html>
